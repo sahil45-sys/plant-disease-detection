@@ -1,0 +1,11 @@
+﻿tensorflow>=2.15
+flask>=3.0
+flask-cors>=4.0
+pillow>=10.0
+numpy>=1.26
+requests>=2.31
+beautifulsoup4>=4.12
+
+
+
+
